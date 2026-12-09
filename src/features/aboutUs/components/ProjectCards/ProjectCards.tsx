@@ -4,6 +4,7 @@ import ImgMicro from '../../assets/micro.svg'
 import ImgLight from '../../assets/light.svg'
 import ImgPeople from '../../assets/people.svg'
 import ImgStar from '../../../../shared/assets/star.svg'
+import useTranslation from '../../../../shared/i18n/useTranslation'
 
 function ProjectCards() {
     type contentProjectCards = {
@@ -12,29 +13,32 @@ function ProjectCards() {
         description: string
     }
 
+    const {
+        t
+    } = useTranslation()
     const content: contentProjectCards[] = [
         {
             src: ImgMicro,
-            title: "Investigação Científica",
-            description: "Exploração e análise de fenômenos."
+            title: t("aboutUs.project.cards.card-1.title") as string,
+            description: t("aboutUs.project.cards.card-1.description") as string
         },
         {
             src: ImgLight,
-            title: "Processos Criativos",
-            description: "Estimula a inovação e soluções originais."
+            title: t("aboutUs.project.cards.card-2.title") as string,
+            description: t("aboutUs.project.cards.card-2.description") as string
         },
         {
             src: ImgPeople,
-            title: "Mediação e Intervenção Sociocultural",
-            description: "Promove a participação cidadã e impacto social."
+            title: t("aboutUs.project.cards.card-3.title") as string,
+            description: t("aboutUs.project.cards.card-3.description") as string
         },
         {
             src: ImgStar,
-            title: "Empreendedorismo",
-            description: "Desenvolve habilidades para criar e gerenciar."
+            title: t("aboutUs.project.cards.card-4.title") as string,
+            description: t("aboutUs.project.cards.card-4.description") as string
         }
     ]
-
+    console.log(content)
     return (
         <div className="project-grid">
             {

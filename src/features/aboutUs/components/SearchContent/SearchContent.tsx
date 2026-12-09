@@ -4,6 +4,8 @@ import '../../aboutUs.scss'
 import ImgBook from '../../assets/book.svg'
 
 function SearchContent() {
+
+
     const pesquisadores: string[] = [
         "Emylle Vitória dos Santos Cruz Silva",
         "Savyu Rayuty Tionacio",
@@ -15,10 +17,7 @@ function SearchContent() {
     ];
 
     const esquerda = pesquisadores.slice(0, 4)
-    const direita = pesquisadores.slice(4, 7)
-    console.log(esquerda)
-    console.log(direita)
-    
+    const direita = pesquisadores.slice(4, 7)    
     return (
         <section className="section-about search-content">
             <h3>PESQUISA DE ARTISTAS E OBRAS</h3>

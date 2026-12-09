@@ -1,0 +1,264 @@
+{ 
+    "headernav": {
+        "start-button": "Inicio",
+        "artists-button": "Artista",
+        "about-button": "Sobre Nos",
+        "search-button": "Pesquisa"
+    },
+    "features-section": {
+        "representation-title": "Representatividade",
+        "representation-paragraph": "Destaque para talentos que transformam o mundo.",
+        "history-title": "História",
+        "history-paragraph": "Conheça trajetórias que inspiram gerações.",
+        "culture-title": "Cultura",
+        "culture-paragraph": "Arte, música, ciência e muito mais, de A a Z."
+    },
+    "footer": {
+        "legally-justified-title": "JUSTIFICADO A DIREITO",
+        "legally-justified-paragraph-text": "Plataforma desenvolvida na disciplina eletiva da Escola Estadual Profº Ana Júlia de Carvalho Mousinho (Localizado no Parque dos Coqueiros, Zona Norte de Natal – RN) por:",
+        "legally-justified-paragraph-author": "Apolônio Guilherme Lima da Silva",
+        "legally-justified-paragraph-role": "(Dev-Web)",
+        "contact-title": "CONTATO",
+        "phrase-paragraph": "Não basta não ser racista, é preciso ser antirracista."
+    },
+    "home": {
+        "main-title": "ENCICLOPÉDIA NEGRA",
+        "sub-p": "Um espaço para descobrir artistas negros de A a Z. Histórias, obras e representatividade em um só lugar",
+        "explore-button": "Explorar Agora"
+    },
+    "artists": {
+        "intro-title": "Explore artistas de A a Z",
+        "intro-description": "Conheça e valorize a história, a cultura e o impacto de grandes artistas negros.",
+        "view-artist-button": "Ver Artista"
+    },
+    "search": {
+        "intro-title": "Pesquisar artistas",
+        "intro-description": "Encontre artistas e personalidades que fazem parte da nossa história.",
+        "entry-placeholder": "Digite o nome do artista...",
+        "entry-button": "Buscar",
+        "suggestion-title": "SUGESTÃO"
+    },
+    "aboutUs": {
+        "my-team": {
+            "title": "NOSSA EQUIPE E PROJETO teste",
+            "paragraph-1": [
+                {
+                    "text": "Conheça as mentes por trás da nossa plataforma e entenda como o"
+                },
+                {
+                    "text": "Projeto Enciclopédia Negra,",
+                    "markingText": true
+                },
+                {
+                    "text": "desenvolvido na disciplina de Eletiva com estudantes da"
+                },
+                {
+                    "text": "2ª série do Ensino Médio",
+                    "markingText": true
+                }, 
+                {
+                    "text": "da"
+                },
+                {
+                    "text": "Escola Estadual Professora Ana Júlia de Carvalho Mousinho,",
+                    "markingText": true
+                },
+                {
+                    "text": "promove a"
+                },
+                {
+                    "text": "valorização da história e da cultura afro-brasileira por meio da educação e da representatividade.",
+                    "bold": true
+                }
+            ],
+            "paragraph-2": [
+                {
+                    "text": "Sob a supervisão e orientação do professor de arte"
+                },
+                {
+                    "text": "Victor Mota,",
+                    "markingText": true
+                },
+                {
+                    "text": "o projeto integra um componente curricular"
+                }, 
+                {
+                    "text": "optativo",
+                    "bold": true
+                },
+                {
+                    "text": "de caráter interdisciplinar e transdisciplinar, oferecendo semestralmente como parte da"
+                }, 
+                {
+                    "text": "formação integral",
+                    "bold": true
+                },
+                {
+                    "text": "dos alunos."
+                }
+            ],
+            "paragraph-3": [
+                {
+                    "text": "De acordo com o"
+                },
+                {
+                    "text": "Referencial Curricular do Ensino Médio Potiguar (2021),",
+                    "markingText": true
+                },
+                {
+                    "text": "\"os Eixos"
+                },
+                {
+                    "text": "Estruturantes",
+                    "bold": true
+                }, 
+                {
+                    "text": "transversalizam a problematização de situações vivenciadas no cotidiano local, regional e/ou global, que, por sua vez, inspiram temas e títulos de"
+                },
+                {
+                    "text": "projetos pedagógicos",
+                    "bold": true
+                },
+                {
+                    "text": "a partir da abordagem suscitada.\""
+                }
+            ]
+        },
+        "project": {
+            "paragraph-1": [
+                {
+                    "text": "A"
+                },
+                {
+                    "text": "disciplina eletiva",
+                    "bold": true
+                },
+                {
+                    "text": "faz parte dos"
+                },
+                { 
+                    "text": "Itinerários Formativos",
+                    "bold": true
+                },
+                {
+                    "text": "do"
+                },
+                {
+                    "text": "Referencial Curricular do Ensino Médio Potiguar,",
+                    "markingText": true
+                }, 
+                {
+                    "text": "conectando-se diretamente à"
+                },
+                {
+                    "text": "Formação Geral Básica.",
+                    "bold": true
+                }
+            ],
+            "paragraph-2": [
+                {
+                    "text": "No nosso caso, essa disciplina está sendo desenvolvida por meio do"
+                },
+                {
+                    "text": "Projeto Enciclopédia Negra",
+                    "markingText": true
+                },
+                { 
+                    "text": "que valoriza a",
+                    "bold": true
+                },
+                {
+                    "text": "cultura afro-brasileira",
+                    "bold": true
+                },
+                {
+                    "text": "e contribui para uma"
+                },
+                {
+                    "text": "educação mais justa e representativa.",
+                    "bold": true
+                }
+            ],
+            "paragraph-3": [
+                {
+                    "text": "O projeto é guiado pelos"
+                },
+                {
+                    "text": "Eixos Estruturantes,",
+                    "markingText": true
+                },
+                {
+                    "text": "que desempenham um papel essencial na"
+                },
+                {
+                    "text": "flexibilização do currículo.",
+                    "bold": true
+                },
+                { 
+                    "text": "São eles:"
+                }
+            ],
+            "cards": {
+                "card-1": {
+                    "title": "Investigação Científica",
+                    "description": "Exploração e análise de fenômenos."
+                },
+                "card-2": {
+                    "title": "Processos Criativos",
+                    "description": "Estimula a inovação e soluções originais."
+                },
+                "card-3": {
+                    "title": "Mediação e Intervenção Sociocultural",
+                    "description": "Promove a participação cidadã e impacto social."
+                },
+                "card-4": {
+                    "title": "Empreendedorismo",
+                    "description": "Desenvolve habilidades para criar e gerenciar."
+                }
+            }
+        },
+        "project-Creation": { 
+            "title": "CRIAÇÃO DA PLATAFORMA",
+            "paragraph": "Nossa plataforma foi desenvolvida por uma equipe dedicada e criativa. Eles transformaram a ideia da Enciclopédia Negra em uma experiência digital acessível e inovadora.",
+            "people": {
+                "people-1": {
+                    "name": "Apolônio Guilherme Lima da Silva",
+                    "about": "Desenvolvedor da plataforma, responsável pela arquitetura, programação e implementação do site"
+                },
+                "people-2": {
+                    "name": "Aristófanes Lázaro da Silva Romão",
+                    "about": "Pesquisa e produção de conteúdo"
+                },
+                "people-3": {
+                    "name": "Vinicius Gabriel Gonzaga Gomes",
+                    "about": "Pesquisa histórica e produção de conteúdo"
+                }
+            }
+        },
+        "search-Content": {
+            "title": "PESQUISA DE ARTISTAS E OBRAS",
+            "paragraph": [
+                {
+                    "text": "Durante o desenvolvimento da"
+                },
+                {
+                    "text": "Enciclopédia Negra,",
+                    "bold": true
+                },
+                {
+                    "text": "os alunos listados abaixo pesquisaram artistas e elaboraram biografias detalhadas. Cada um também selecionou duas obras de arte para compor a exposição final do projeto."
+                }
+            ]
+        },
+        "search-Concept": {
+            "title": "PESQUISA DO CONCEITO DAS OBRAS",
+            "sub-title": "Pesquisadores do conceito",
+            "paragraph": "A equipe foi braba e garantiu que as obras fossem vistas como devem: com presença, estrutura e impacto. Responsáveis pela logística, montagem e organização geral do espaço."
+        },
+        "exhibition-Organization": {
+            "title": "ORGANIZAÇÃO DE UMA EXPOSIÇÃO",
+            "sub-title": "Time da missão",
+            "paragraph": "Feito foi – as obras foram vistas como devem. A equipe cuidou de cada detalhe para garantir uma exposição marcante e significativa."
+        }
+    }
+}

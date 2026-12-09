@@ -1,0 +1,42 @@
+
+{
+    "headernav": {
+        "start-button": "Home",
+        "artists-button": "Artists",
+        "about-button": "About Us",
+        "search-button": "Search"
+    },
+    "features-section": {
+        "representation-title": "Representation",
+        "representation-paragraph": "Celebrating talents that are changing the world.",
+        "history-title": "History",
+        "history-paragraph": "Discover stories that inspire generations.",
+        "culture-title": "Culture",
+        "culture-paragraph": "Art, music, science, and much more, from A to Z."
+    },
+    "footer": {
+        "legally-justified-title": "ABOUT THIS PROJECT",
+        "legally-justified-paragraph-text": "This platform was developed as part of an elective course at Professor Ana Júlia de Carvalho Mousinho State School, located in Parque dos Coqueiros, in the North Zone of Natal, Rio Grande do Norte, Brazil, by:",
+        "legally-justified-paragraph-author": "Apolônio Guilherme Lima da Silva",
+        "legally-justified-paragraph-role": "(Web Developer)",
+        "contact-title": "CONTACT",
+        "phrase-paragraph": "It is not enough to be non-racist; we must be actively anti-racist."
+    },
+    "home": {
+        "main-title": "BLACK ENCYCLOPEDIA",
+        "sub-p": "A space to discover Black artists from A to Z. Stories, works, and representation all in one place.",
+        "explore-button": "Explore Now"
+    },
+    "artists": {
+        "intro-title": "Explore Artists from A to Z",
+        "intro-description": "Discover and celebrate the history, culture, and impact of great Black artists.",
+        "view-artist-button": "View Artist"
+    },
+    "search": {
+        "intro-title": "Search Artists",
+        "intro-description": "Find artists and notable figures who are part of our history.",
+        "entry-placeholder": "Enter an artist's name...",
+        "entry-button": "Search",
+        "suggestion-title": "SUGGESTION"
+    }
+}

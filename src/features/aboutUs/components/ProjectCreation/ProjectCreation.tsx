@@ -1,33 +1,38 @@
 import './ProjectCreation.scss'
 import '../../aboutUs.scss'
 import ImgPeople from '../../assets/people'
+import useTranslation from '../../../../shared/i18n/useTranslation';
 
 function ProjectCreation() {
+    const {
+        t
+    } = useTranslation()
+
     const people = [
         {
-            nome: "Apolônio Guilherme Lima da Silva",
-            sobre: "Desenvolvedor da plataforma, responsável pela arquitetura, programação e implementação do site"
+            nome: t("aboutUs.project-Creation.people.people-1.name"),
+            sobre: t("aboutUs.project-Creation.people.people-1.about")
         },
         {
-            nome: "Aristófanes Lázaro da Silva Romão",
-            sobre: "Pesquisa e produção de conteúdo"
+            nome: t("aboutUs.project-Creation.people.people-2.name"),
+            sobre: t("aboutUs.project-Creation.people.people-2.about")
         },
         {
-            nome: "Vinicius Gabriel Gonzaga Gomes",
-            sobre: "Pesquisa histórica e produção de conteúdo"
+            nome: t("aboutUs.project-Creation.people.people-3.name"),
+            sobre: t("aboutUs.project-Creation.people.people-3.about")
         }
     ];
 
     return (
         <section className='section-about project-creation'>
-            <h3>CRIAÇÃO DA PLATAFORMA</h3>
-            <p className='about-paragraph'>Nossa plataforma foi desenvolvida por uma equipe dedicada e criativa. Eles transformaram a ideia da Enciclopédia Negra em uma experiência digital acessível e inovadora.</p>
+            <h3>{t("aboutUs.project-Creation.title") as string}</h3>
+            <p className='about-paragraph'>{t("aboutUs.project-Creation.paragraph") as string}</p>
             <ul>
                 {
                     people.map(({nome, sobre}, key) => (
                         <li key={key}>
                             <ImgPeople />
-                            <p><strong>{nome}</strong> — {sobre}</p>
+                            <p><strong>{nome as string}</strong> — {sobre as string}</p>
                         </li>
                     ))
                 }

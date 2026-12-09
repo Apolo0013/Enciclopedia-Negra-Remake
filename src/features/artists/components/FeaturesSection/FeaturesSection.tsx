@@ -5,45 +5,30 @@ import ImgStar from '../../../../shared/assets/star.svg'
 import ImgHeart from '../../assets/heart.svg'
 //componente
 import FeaturesCard from '../FeaturesCard/FeaturesCard'
-import type { recordContentFeaturesType } from './type'
+//traducao/translate
+import useTranslation from '../../../../shared/i18n/useTranslation'
 
 function FeaturesSection() {
-    const contentFeatures: recordContentFeaturesType = {
-        representation: {
-            title: "Representatividade",
-            description: "Destaque para talentos que transformam o mundo.",
-            src: ImgPeople
-        },
-        history: {
-            title: "História",
-            description: "Conheça trajetórias que inspiram gerações.",
-            src: ImgStar
-        },
-        culture: {
-            title: "Cultura",
-            description: "Arte, música, ciência e muito mais, de A a Z.",
-            src: ImgHeart
-        }
-    }
+    const {t} = useTranslation()
     return (
         <section className="wraper-features-section">
             <div className='features-section'>
                 <FeaturesCard
-                    title={contentFeatures.representation.title}
-                    description={contentFeatures.representation.description}
-                    src={contentFeatures.representation.src}
+                    title={t('features-section.representation-title') as string}
+                    description={t("features-section.representation-paragraph") as string}
+                    src={ImgPeople}
                 />
                 <div className="line"></div>
                 <FeaturesCard
-                    title={contentFeatures.history.title}
-                    description={contentFeatures.history.description}
-                    src={contentFeatures.history.src}
+                    title={t("features-section.history-title") as string}
+                    description={t("features-section.history-paragraph") as string}
+                    src={ImgStar}
                 />
                 <div className="line"></div>
                 <FeaturesCard
-                    title={contentFeatures.culture.title}
-                    description={contentFeatures.culture.description}
-                    src={contentFeatures.culture.src}
+                    title={t("features-section.culture-title") as string}
+                    description={t("features-section.culture-paragraph") as string}
+                    src={ImgHeart}
                 />
             </div>
         </section>

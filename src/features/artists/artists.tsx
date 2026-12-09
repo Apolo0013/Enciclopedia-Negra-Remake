@@ -5,19 +5,18 @@ import ArtistsGrid from './components/ArtistsGrid'
 import FeaturesSection from './components/FeaturesSection'
 import Footer from '../../shared/components/Footer/Footer'
 import IntroPage from '../../shared/components/IntroPage'
+//translate/traducao
+import useTranslation from '../../shared/i18n/useTranslation'
 
 
 function Artists() {
-    const contentIntro = {
-        title: "Explore artistas de A a Z",
-        description: "Conheça e valorize a história, a cultura e o impacto de grandes artistas negros."
-    }
+    const {t} = useTranslation()
     return (
         <main className="artists">
             <HeaderNav showLine />
             <IntroPage
-                title={contentIntro.title}
-                description={contentIntro.description}
+                title={t("artists.intro-title") as string}
+                description={t("artists.intro-description") as string}
             />
             <ArtistsGrid />
             <FeaturesSection />

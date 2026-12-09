@@ -4,21 +4,28 @@ import ImgEmail from '../../assets/email.svg'
 import ImgPhone from '../../assets/phone.svg'
 import ImgLinkedin from '../../assets/linkedin.svg'
 import ImgAspas from '../../assets/aspas.svg'
+//tranaslatee/traducao
+import useTranslation from '../../i18n/useTranslation'
 
 function Footer() {
-
-
+    const {t} = useTranslation()
     const year = new Date().getFullYear()
     return (
         <footer className='wraper-footer'>
             <div className='footer'>
                 <div className="footer-card">
-                    <h3>JUSTIFICADO A DIREITO</h3>
-                    <p>Plataforma desenvolvida na disciplina eletiva da Escola Estadual Profº Ana Júlia de Carvalho Mousinho (Localizado no Parque dos Coqueiros, Zona Norte de Natal – RN) por: <strong>Apolônio Guilherme Lima da Silva</strong> (Dev-Web)</p>
+                    <h3>{t("footer.legally-justified-title")}</h3>
+                    <p>
+                        {t("footer.legally-justified-paragraph-text")}
+                        {" "}
+                        <strong>{t("footer.legally-justified-paragraph-author")}</strong>
+                        {" "}
+                        {t("footer.legally-justified-paragraph-role")}
+                    </p>
                 </div>
                 <div className="footer-line"></div>
                 <div className="footer-card">
-                    <h3>CONTATO</h3>
+                    <h3>{t("footer.contact-title")}</h3>
                     <div className="footer-contact">
                         <div>
                             <img
@@ -48,7 +55,7 @@ function Footer() {
                         src={ImgAspas}
                         alt=""
                     />
-                    <h2>Não basta não ser racista, é preciso ser antirracista.</h2>
+                    <h2>{t("footer.phrase-paragraph")}</h2>
                     <h3>– Angela Davis</h3>
                 </div>
             </div>

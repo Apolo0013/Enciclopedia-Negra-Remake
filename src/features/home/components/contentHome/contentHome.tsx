@@ -1,19 +1,20 @@
 //hook
 import { useNavigate } from 'react-router-dom'
+import useTranslation from '../../../../shared/i18n/useTranslation'
 //css
 import './ContentHome.scss'
 
 function ContentHome() {
+    const {t} = useTranslation()
     const nv = useNavigate()
     return (
         <section className='content-home'>
-            <h1>ENCICLOPÉDIA NEGRA</h1>
-            <p>Um espaço para descobrir artistas negros de A a Z.
-                Histórias, obras e representatividade em um só lugar.</p>
+            <h1>{t('home.main-title') as string}</h1>
+            <p>{t('home.sub-p') as string}</p>
             <button
                 className='btn-show-artist'
                 onClick={() => nv("/artists")}
-            >Explorar Agora</button>
+            >{t('home.explore-button') as string}</button>
         </section>
     )
 }

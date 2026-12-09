@@ -7,6 +7,9 @@ import { type Dispatch, type InputEvent, type SetStateAction, type SubmitEvent }
 import SearchSuggestion from '../SearchSuggestion'
 import type { suggestionSearch } from '../../hook/type'
 import useMediaQuery from '../../../../shared/hook/useMediaQuery'
+//traducao
+import useTranslation from '../../../../shared/i18n/useTranslation'
+
 type Props = {
     setValueEntry: Dispatch<SetStateAction<string>>,
     valueEntry: string,
@@ -24,6 +27,7 @@ function BarSearch({
     valueEntry,
     valuesSeggestion
 }: Props) {
+    const {t} = useTranslation()
     //Responsividade
     //! é igual ou menor do que 768px
     const isMobile = useMediaQuery("(max-width: 768px)")
@@ -41,9 +45,9 @@ function BarSearch({
                     }}
                     value={valueEntry}
                     type="search"
-                    id="pesquisa"
+                    id={"pesquisa"}
                     name='q'
-                    placeholder='Digite o nome do artista...'
+                    placeholder={t("search.entry-placeholder")}
                 />
 
                 <button
@@ -54,7 +58,7 @@ function BarSearch({
                     {
                         !isMobile  
                             ?   <>
-                                    <p>Buscar</p>
+                                    <p>{t("search.entry-button")}</p>
                                     <ImgArrowTail />
                                 </>
                             : <ImgSearch/>

@@ -7,12 +7,11 @@ import SearchResult from './components/SearchResult'
 import Footer from '../../shared/components/Footer'
 //hook
 import useSearch from './hook/useSearch'
+//translate/traducao
+import useTranslation from '../../shared/i18n/useTranslation'
 
 function Search() {
-    const contentIntro = {
-        title: "Pesquisar artistas",
-        description: "Encontre artistas e personalidades que fazem parte da nossa história."
-    }
+    const {t} = useTranslation()
     const {
         handleSubmit,
         setValueEntry,
@@ -26,8 +25,8 @@ function Search() {
         <main className="search">
             <HeaderNav showLine />
             <IntroPage
-                title={contentIntro.title}
-                description={contentIntro.description}
+                title={t("search.intro-title") as string}
+                description={t("search.intro-description") as string}
             />
             <div className="wraper-padding">
                 <SearchBar

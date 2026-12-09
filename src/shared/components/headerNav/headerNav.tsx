@@ -4,7 +4,9 @@ import ImgBurgerMenu from '../../assets/menu-burger.svg'
 //componente
 import MenuMobile from './MenuMobile'
 import MenuDesktop from './MenuDesktop'
+//hook
 import useHeaderNav from './useHeaderNav'
+import useTranslation from '../../i18n/useTranslation'
 
 type Props = {
     showLine?: boolean,
@@ -15,7 +17,8 @@ function HeaderNav({
     showLine = false,
     posAbsolute = false
 }: Props) {
-    //
+    const {t} = useTranslation()
+    //hook
     const header = useHeaderNav()
     const {
         isMobile,
@@ -31,7 +34,7 @@ function HeaderNav({
                 }}
             >
                 <div className='header-nav-icon'>
-                    <h2>ENCICLOPÉDIA NEGRA</h2>
+                    <h2>{t('home.main-title') as string}</h2>
                     { 
                         showLine 
                             ?  <div className="line-icon">

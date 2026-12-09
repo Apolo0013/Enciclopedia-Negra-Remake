@@ -4,7 +4,11 @@ import ImgSearch from '../../assets/Search'
 //hook
 import { useNavigate } from 'react-router-dom'
 import { useLocation } from 'react-router-dom'
+import useTranslation from '../../i18n/useTranslation'
+
 function MenuDesktop() {
+    //hook
+    const {t} = useTranslation()
     const location = useLocation()
     type namesPages = "home" | "artists" | "about-us" | "search"
     const namePage = location.pathname.split('/')[2] as namesPages  
@@ -16,19 +20,19 @@ function MenuDesktop() {
                     className={namePage == "home" ? 'active-rota' : ''}
                     onClick={() => nav('/home')}
                 >
-                    Inicio
+                    {t('headernav.start-button')}
                 </li>
                 <li
                     className={namePage == 'artists' ? 'active-rota' : ''}
                     onClick={() => nav('/artists')}
                 >
-                    Artista
+                    {t('headernav.artists-button')}
                 </li>
                 <li
                     className={namePage == "about-us" ? 'active-rota' : ""}
                     onClick={() => nav('/about-us')}
                 >
-                    Sobre Nos
+                    {t('headernav.about-button')}
                 </li>
                 <li
                     className={namePage == 'search' ? "active-rota" : ""}

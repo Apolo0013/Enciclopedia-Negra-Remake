@@ -8,6 +8,8 @@ import ImgInfo from '../../assets/info.svg'
 //hook
 import useHeaderNav from './useHeaderNav'
 import { useNavigate } from 'react-router-dom'
+//translate/traducao
+import useTranslation from '../../i18n/useTranslation'
 //
 type Props = {
     useHeaderNav: ReturnType<typeof useHeaderNav>
@@ -16,6 +18,7 @@ type Props = {
 function MenuMobile({ useHeaderNav }: Props) {
     const nav = useNavigate()
     //hook
+    const {t} = useTranslation()
     const {
         clickMenuMobile,
         setClickMenuMobile
@@ -45,7 +48,7 @@ function MenuMobile({ useHeaderNav }: Props) {
                             src={ImgHome}
                             alt="Imagem de um casa."
                         />
-                        <p>Início</p>
+                        <p>{t('headernav.start-button')}</p>
                     </li>
                     <div className='nav-line'></div>
                     <li
@@ -55,7 +58,7 @@ function MenuMobile({ useHeaderNav }: Props) {
                             src={ImgArtists}
                             alt="Imagem de pessoas ou artistas"
                         />
-                        <p>Artistas</p>
+                        <p>{t('headernav.artists-button')}</p>
                     </li>
                     <div className='nav-line'></div>
                     <li
@@ -65,14 +68,14 @@ function MenuMobile({ useHeaderNav }: Props) {
                             src={ImgInfo}
                             alt="Imagem de informação"
                         />
-                        <p>Sobre nós</p>
+                        <p>{t('headernav.about-button')}</p>
                     </li>
                     <div className='nav-line'></div>
                     <li
                         onClick={() => nav("/search")}
                     >
                         <ImgSearch />
-                        <p>Pesquisa</p>
+                        <p> {t('headernav.search-button')}</p>
                     </li>
                 </nav>
             </div>
