@@ -2,8 +2,13 @@ import './ExhibitionOrganization.scss'
 //imagens
 import ImgPeople from '../../assets/people'
 import ImgTools from '../../assets/tools.svg'
+import useTranslation from '../../../../shared/i18n/useTranslation'
 
 function ExhibitionOrganization() {
+    const {
+        t
+    } = useTranslation()
+
     const content: string[] = [
         "Anny Gabrielli Silva Félix de Lima",
         "Antony Derick Freire da Silva",
@@ -19,11 +24,11 @@ function ExhibitionOrganization() {
 
     return (
         <section className="section-about exhibition-organization">
-            <h3>ORGANIZAÇÃO DE UMA EXPOSIÇÃO</h3>
-            <p>Feito foi – as obras foram vistas como devem. A equipe cuidou de cada detalhe para garantir uma exposição marcante e significativa.</p>
+            <h3>{t("aboutUs.exhibition-Organization.title") as string}</h3>
+            <p>{t("aboutUs.exhibition-Organization.paragraph") as string}</p>
             <div className="sub-title">
                 <ImgPeople />
-                <h4>Time da missão</h4>
+                <h4>{t("aboutUs.exhibition-Organization.sub-title") as string}</h4>
             </div>
             <div className="dual-list">
                 <ul>
