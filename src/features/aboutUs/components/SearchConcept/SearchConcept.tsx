@@ -2,8 +2,13 @@ import './SearchConcept.scss'
 //imagens
 import ImgPincel from '../../assets/pincel.svg'
 import ImgClip from '../../assets/clipboard.svg'
+import useTranslation from '../../../../shared/i18n/useTranslation';
 
 function SearchConcept() {
+    const {
+        t
+    } = useTranslation()
+
     const pesquisadoresConceito: string[] = [
         "Fagner Pereira da Silva",
         "Jhonata Michel França dos Santos",
@@ -13,14 +18,14 @@ function SearchConcept() {
 
     return (
         <section className='section-about search-concept'>
-            <h3>PESQUISA DO CONCEITO DAS OBRAS</h3>
-            <p className='about-paragraph'>A equipe foi braba e garantiu que as obras fossem vistas como devem: com presença, estrutura e impacto. Responsáveis pela logística, montagem e organização geral do espaço.</p>
+            <h3>{t("aboutUs.search-Concept.title") as string}</h3>
+            <p className='about-paragraph'>{t("aboutUs.search-Concept.paragraph") as string}</p>
             <div className='sub-title'>
                 <img
                     src={ImgClip}
                     alt="Imagem de um prancheta"
                 />
-                <h4>Pesquisadores do conceito</h4>
+                <h4>{t("aboutUs.search-Concept.sub-title") as string}</h4>
             </div>
             <ul>
                 {
