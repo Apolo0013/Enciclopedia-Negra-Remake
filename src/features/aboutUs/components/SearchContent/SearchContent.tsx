@@ -2,9 +2,14 @@ import './SearchContent.scss'
 import '../../aboutUs.scss'
 //imagens
 import ImgBook from '../../assets/book.svg'
+import useTranslation from '../../../../shared/i18n/useTranslation';
+import type { TextStyle } from '../../../../shared/i18n/type';
 
 function SearchContent() {
-
+    const {
+        t,
+        renderTextStyle
+    } = useTranslation()
 
     const pesquisadores: string[] = [
         "Emylle Vitória dos Santos Cruz Silva",
@@ -17,11 +22,13 @@ function SearchContent() {
     ];
 
     const esquerda = pesquisadores.slice(0, 4)
-    const direita = pesquisadores.slice(4, 7)    
+    const direita = pesquisadores.slice(4, 7)   
+    
+    const p1 = renderTextStyle(t("aboutUs.search-Content.paragraph") as TextStyle[])
     return (
         <section className="section-about search-content">
-            <h3>PESQUISA DE ARTISTAS E OBRAS</h3>
-            <p className='about-paragraph'>Durante o desenvolvimento da <strong>Enciclopédia Negra</strong>, os alunos listados abaixo pesquisaram artistas e elaboraram biografias detalhadas. Cada um também selecionou duas obras de arte para compor a exposição final do projeto.</p>
+            <h3>{t("aboutUs.search-Content.title") as string}</h3>
+            <p className='about-paragraph'>{p1}</p>
             <div className='dual-list'>
                 <ul>
                     {
