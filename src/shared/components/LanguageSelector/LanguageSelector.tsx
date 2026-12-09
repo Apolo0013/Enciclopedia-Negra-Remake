@@ -4,7 +4,12 @@ import ImgWorld from '../../assets/world.svg'
 import { useLanguageStore } from '../../../stores/language.store'
 import { useEffect, useState } from 'react'
 
-function LanguageSelector() {
+type Props = {
+    mobile?: boolean,
+    height?: string // largura do container que mudar o idioma
+}
+
+function LanguageSelector({ height, mobile }: Props) {
     const set = useLanguageStore(state => state.setLanguage)
     const language = useLanguageStore(state => state.language)
     const [toggle, setToggle] = useState<boolean>(true)
@@ -13,14 +18,16 @@ function LanguageSelector() {
     }, [toggle])
     return (
         <div
-            className="wraper-language-selector"
+            className={`wraper-language-selector ${mobile ? "mobile-language-selector" : ""}`}
             onClick={() => setToggle(prev => !prev)}
         >
             <div
+                style={{height}}
                 className="language-selector"
                 aria-label='Para mudar idioma'
             >
                 <img
+                    className='img-world'
                     src={ImgWorld}
                     alt="Imagem do mundo"
                 />

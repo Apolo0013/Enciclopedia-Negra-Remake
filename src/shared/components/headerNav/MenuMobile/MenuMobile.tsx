@@ -10,6 +10,7 @@ import useHeaderNav from '../useHeaderNav'
 import { useNavigate } from 'react-router-dom'
 //translate/traducao
 import useTranslation from '../../../i18n/useTranslation'
+import LanguageSelector from '../../LanguageSelector/LanguageSelector'
 //
 type Props = {
     useHeaderNav: ReturnType<typeof useHeaderNav>
@@ -25,6 +26,10 @@ function MenuMobile({ useHeaderNav }: Props) {
     } = useHeaderNav
     return (
         <div
+            onClick={(e) => {
+                //ele clicou diretamente aqui ele vai fecha
+                if (e.target == e.currentTarget) setClickMenuMobile(false)
+            }}
             className="menu-mobile"
             style={{
                 left: clickMenuMobile ? "0%" : "100%"
@@ -33,9 +38,13 @@ function MenuMobile({ useHeaderNav }: Props) {
             <div className='wraper-nav-mobile'>
                 <div
                     className="menu-close"
-                    onClick={() => setClickMenuMobile(false)}
                 >
+                    <LanguageSelector
+                        mobile
+                    />
                     <img
+                        onClick={() => setClickMenuMobile(false)}
+                        className='close'
                         src={ImgClose}
                         alt=""
                     />

@@ -47,7 +47,8 @@ function HeaderNav({
                 {
                     //Para DeskTop
                     !isMobile
-                        ? <MenuDesktop/>
+                        ? <MenuDesktop /> // desktop
+                        // menu para abrir o container lateral
                         : <div className='menu-burger'
                             onClick={() => {
                                 setClickMenuMobile(prev => !prev)
@@ -59,8 +60,15 @@ function HeaderNav({
                             />
                         </div>
                 }
-                <div className='w-full h-[50%] bg-(--border) place-self-center'></div>
-                <LanguageSelector />
+                {
+                    //so fica vivo se for desktop
+                    !isMobile
+                        ? <>
+                            <div className='w-full h-[50%] bg-(--border) place-self-center'></div>
+                            <LanguageSelector />
+                        </>
+                        : null
+                }
             </header>
             {
                 //Para Mobile

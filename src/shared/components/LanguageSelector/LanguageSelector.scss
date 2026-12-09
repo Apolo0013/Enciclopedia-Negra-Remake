@@ -24,9 +24,9 @@
         justify-items: center;
         align-content: center;
 
-        img {
+        img.img-world {
             place-self: center;
-            height:80%;
+            height: 80%;
         }
 
         p {
@@ -34,11 +34,25 @@
             place-self: center;
             font-size: 18px;
             transition: color 0.2s ease-in;
+            color: plt.$text;
         }
 
         p.no-selector-language {
             color: plt.$text-soft;
             font-weight: 500;
+        }
+    }
+}
+
+.mobile-language-selector {
+    padding: 0;
+    place-self: start center;
+
+    .language-selector {
+        height: 100%;
+        
+        .img-world {
+            height: 70% !important;
         }
     }
 }

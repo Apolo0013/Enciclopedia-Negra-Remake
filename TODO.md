@@ -8,3 +8,7 @@
     - Traducao de `ProjectCreation.tsx` ja feita PT-BR
 ##DATA **09/12/2026 - 01:41**
     - Faça o resto da traducao em `AboutUs.tsx`
+##DATA **09/12/2026 - 12:56**
+    - Faça o resto da traducao em `AboutUs.tsx` Feita.
+    - interface de alternar linguagem feita.
+

@@ -94,3 +94,9 @@
         }
     }
 }
+
+@media (max-width: 500px) {
+    .header-nav {
+        grid-template-columns: 55% 1fr;
+    }
+}
