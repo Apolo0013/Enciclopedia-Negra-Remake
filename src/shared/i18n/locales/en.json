@@ -1,4 +1,3 @@
-
 {
     "headernav": {
         "start-button": "Home",
@@ -8,35 +7,260 @@
     },
     "features-section": {
         "representation-title": "Representation",
-        "representation-paragraph": "Celebrating talents that are changing the world.",
+        "representation-paragraph": "Highlighting talents that transform the world.",
         "history-title": "History",
-        "history-paragraph": "Discover stories that inspire generations.",
+        "history-paragraph": "Discover journeys that inspire generations.",
         "culture-title": "Culture",
         "culture-paragraph": "Art, music, science, and much more, from A to Z."
     },
     "footer": {
-        "legally-justified-title": "ABOUT THIS PROJECT",
-        "legally-justified-paragraph-text": "This platform was developed as part of an elective course at Professor Ana Júlia de Carvalho Mousinho State School, located in Parque dos Coqueiros, in the North Zone of Natal, Rio Grande do Norte, Brazil, by:",
+        "legally-justified-title": "RIGHT-ALIGNED INFO",
+        "legally-justified-paragraph-text": "Platform developed in the elective course at Escola Estadual Profº Ana Júlia de Carvalho Mousinho (located in Parque dos Coqueiros, North Zone of Natal – RN) by:",
         "legally-justified-paragraph-author": "Apolônio Guilherme Lima da Silva",
-        "legally-justified-paragraph-role": "(Web Developer)",
+        "legally-justified-paragraph-role": "(Web Dev)",
         "contact-title": "CONTACT",
-        "phrase-paragraph": "It is not enough to be non-racist; we must be actively anti-racist."
+        "phrase-paragraph": "It is not enough to not be racist; we must be antiracist."
     },
     "home": {
         "main-title": "BLACK ENCYCLOPEDIA",
-        "sub-p": "A space to discover Black artists from A to Z. Stories, works, and representation all in one place.",
+        "sub-p": "A space to discover Black artists from A to Z. Stories, works, and representation in one place",
         "explore-button": "Explore Now"
     },
     "artists": {
-        "intro-title": "Explore Artists from A to Z",
-        "intro-description": "Discover and celebrate the history, culture, and impact of great Black artists.",
+        "intro-title": "Explore artists from A to Z",
+        "intro-description": "Get to know and value the history, culture, and impact of great Black artists.",
         "view-artist-button": "View Artist"
     },
     "search": {
-        "intro-title": "Search Artists",
-        "intro-description": "Find artists and notable figures who are part of our history.",
-        "entry-placeholder": "Enter an artist's name...",
+        "intro-title": "Search artists",
+        "intro-description": "Find artists and figures who are part of our history.",
+        "entry-placeholder": "Enter the artist's name...",
         "entry-button": "Search",
         "suggestion-title": "SUGGESTION"
+    },
+    "aboutUs": {
+        "my-team": {
+            "title": "OUR TEAM AND PROJECT",
+            "paragraph-1": [
+                {
+                    "text": "Meet the minds behind our platform and understand how the"
+                },
+                {
+                    "text": "Black Encyclopedia Project,",
+                    "markingText": true
+                },
+                {
+                    "text": "developed in the Elective course with students from the"
+                },
+                {
+                    "text": "11th grade (2nd year of High School)",
+                    "markingText": true
+                },
+                {
+                    "text": "at"
+                },
+                {
+                    "text": "Escola Estadual Professora Ana Júlia de Carvalho Mousinho,",
+                    "markingText": true
+                },
+                {
+                    "text": "promotes the"
+                },
+                {
+                    "text": "valuation of Afro-Brazilian history and culture through education and representation.",
+                    "bold": true
+                }
+            ],
+            "paragraph-2": [
+                {
+                    "text": "Under the supervision and guidance of art teacher"
+                },
+                {
+                    "text": "Victor Mota,",
+                    "markingText": true
+                },
+                {
+                    "text": "the project is part of an"
+                },
+                {
+                    "text": "elective",
+                    "bold": true
+                },
+                {
+                    "text": "curricular component with an interdisciplinary and transdisciplinary approach, offered every semester as part of students'"
+                },
+                {
+                    "text": "holistic development.",
+                    "bold": true
+                }
+            ],
+            "paragraph-3": [
+                {
+                    "text": "According to the"
+                },
+                {
+                    "text": "Potiguar High School Curriculum Framework (2021),",
+                    "markingText": true
+                },
+                {
+                    "text": "\"the"
+                },
+                {
+                    "text": "Structuring Axes",
+                    "bold": true
+                },
+                {
+                    "text": "cut across the problematization of situations experienced in local, regional, and/or global everyday life, which in turn inspire themes and titles for"
+                },
+                {
+                    "text": "pedagogical projects",
+                    "bold": true
+                },
+                {
+                    "text": "based on the approach raised.\""
+                }
+            ]
+        },
+        "project": {
+            "paragraph-1": [
+                {
+                    "text": "The"
+                },
+                {
+                    "text": "elective course",
+                    "bold": true
+                },
+                {
+                    "text": "is part of the"
+                },
+                {
+                    "text": "Training Pathways",
+                    "bold": true
+                },
+                {
+                    "text": "in the"
+                },
+                {
+                    "text": "Potiguar High School Curriculum Framework,",
+                    "markingText": true
+                },
+                {
+                    "text": "connecting directly to"
+                },
+                {
+                    "text": "General Basic Education.",
+                    "bold": true
+                }
+            ],
+            "paragraph-2": [
+                {
+                    "text": "In our case, this course is being developed through the"
+                },
+                {
+                    "text": "Black Encyclopedia Project,",
+                    "markingText": true
+                },
+                {
+                    "text": "which values",
+                    "bold": true
+                },
+                {
+                    "text": "Afro-Brazilian culture",
+                    "bold": true
+                },
+                {
+                    "text": "and contributes to a"
+                },
+                {
+                    "text": "fairer and more representative education.",
+                    "bold": true
+                }
+            ],
+            "paragraph-3": [
+                {
+                    "text": "The project is guided by the"
+                },
+                {
+                    "text": "Structuring Axes,",
+                    "markingText": true
+                },
+                {
+                    "text": "which play an essential role in"
+                },
+                {
+                    "text": "making the curriculum more flexible.",
+                    "bold": true
+                },
+                {
+                    "text": "They are:"
+                }
+            ],
+            "cards": {
+                "card-1": {
+                    "title": "Scientific Investigation",
+                    "description": "Exploration and analysis of phenomena."
+                },
+                "card-2": {
+                    "title": "Creative Processes",
+                    "description": "Encourages innovation and original solutions."
+                },
+                "card-3": {
+                    "title": "Sociocultural Mediation and Intervention",
+                    "description": "Promotes civic participation and social impact."
+                },
+                "card-4": {
+                    "title": "Entrepreneurship",
+                    "description": "Develops skills to create and manage."
+                }
+            }
+        },
+        "project-Creation": {
+            "title": "PLATFORM CREATION",
+            "paragraph": "Our platform was developed by a dedicated and creative team. They turned the idea of the Black Encyclopedia into an accessible and innovative digital experience.",
+            "people": {
+                "people-1": {
+                    "name": "Apolônio Guilherme Lima da Silva",
+                    "about": "Platform developer, responsible for the architecture, programming, and implementation of the website"
+                },
+                "people-2": {
+                    "name": "Aristófanes Lázaro da Silva Romão",
+                    "about": "Research and content production"
+                },
+                "people-3": {
+                    "name": "Vinicius Gabriel Gonzaga Gomes",
+                    "about": "Historical research and content production"
+                }
+            }
+        },
+        "search-Content": {
+            "title": "ARTIST AND ARTWORK RESEARCH",
+            "paragraph": [
+                {
+                    "text": "During the development of the"
+                },
+                {
+                    "text": "Black Encyclopedia,",
+                    "bold": true
+                },
+                {
+                    "text": "the students listed below researched artists and wrote detailed biographies. Each one also selected two artworks to make up the project's final exhibition."
+                }
+            ]
+        },
+        "search-Concept": {
+            "title": "ARTWORK CONCEPT RESEARCH",
+            "sub-title": "Concept researchers",
+            "paragraph": "The team crushed it and made sure the works were seen the way they should be: with presence, structure, and impact. Responsible for logistics, setup, and overall organization of the space."
+        },
+        "exhibition-Organization": {
+            "title": "EXHIBITION ORGANIZATION",
+            "sub-title": "Mission squad",
+            "paragraph": "Mission accomplished—the works were seen the way they should be. The team took care of every detail to ensure a memorable and meaningful exhibition."
+        },
+        "responsible-Supervision": {
+            "title": "SUPERVISION AND GUIDANCE",
+            "paragraph-1": "Art Teacher at Escola Estadual Professora Ana Júlia de Carvalho Mousinho",
+            "paragraph-2": "Master's in Art Teaching and Specialist in Assertive Practices"
+        }
     }
 }
