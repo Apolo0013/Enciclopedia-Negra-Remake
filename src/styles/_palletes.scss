@@ -19,3 +19,27 @@ $accent-green: #66734D;
 // Bordas
 $border: rgba(255,255,255,.08);
 $shadow: rgba(0,0,0,.45);
+
+:root {
+    // Base
+    --background: #{$background};
+    --surface: #{$surface};
+    --surface-2: #{$surface-2};
+
+    // Texto
+    --text: #{$text};
+    --text-soft: #{$text-soft};
+    --text-muted: #{$text-muted};
+
+    // Destaque
+    --primary: #{$primary};
+    --primary-hover: #{$primary-hover};
+
+    // Secundárias
+    --accent-red: #{$accent-red};
+    --accent-green: #{$accent-green};
+
+    // Bordas
+    --border: #{$border};
+    --shadow: #{$shadow};
+}

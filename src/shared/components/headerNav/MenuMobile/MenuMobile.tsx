@@ -1,15 +1,15 @@
 import './MenuMobile.scss'
 //Imagem
-import ImgSearch from '../../assets/Search'
-import ImgClose from '../../assets/close.svg'
-import ImgHome from '../../assets/home.svg'
-import ImgArtists from '../../assets/artists.svg'
-import ImgInfo from '../../assets/info.svg'
+import ImgSearch from '../../../assets/Search'
+import ImgClose from '../../../assets/close.svg'
+import ImgHome from '../../../assets/home.svg'
+import ImgArtists from '../../../assets/artists.svg'
+import ImgInfo from '../../../assets/info.svg'
 //hook
-import useHeaderNav from './useHeaderNav'
+import useHeaderNav from '../useHeaderNav'
 import { useNavigate } from 'react-router-dom'
 //translate/traducao
-import useTranslation from '../../i18n/useTranslation'
+import useTranslation from '../../../i18n/useTranslation'
 //
 type Props = {
     useHeaderNav: ReturnType<typeof useHeaderNav>
@@ -48,7 +48,7 @@ function MenuMobile({ useHeaderNav }: Props) {
                             src={ImgHome}
                             alt="Imagem de um casa."
                         />
-                        <p>{t('headernav.start-button')}</p>
+                        <p>{t('headernav.start-button') as string}</p>
                     </li>
                     <div className='nav-line'></div>
                     <li
@@ -58,7 +58,7 @@ function MenuMobile({ useHeaderNav }: Props) {
                             src={ImgArtists}
                             alt="Imagem de pessoas ou artistas"
                         />
-                        <p>{t('headernav.artists-button')}</p>
+                        <p>{t('headernav.artists-button') as string}</p>
                     </li>
                     <div className='nav-line'></div>
                     <li
@@ -68,14 +68,14 @@ function MenuMobile({ useHeaderNav }: Props) {
                             src={ImgInfo}
                             alt="Imagem de informação"
                         />
-                        <p>{t('headernav.about-button')}</p>
+                        <p>{t('headernav.about-button') as string}</p>
                     </li>
                     <div className='nav-line'></div>
                     <li
                         onClick={() => nav("/search")}
                     >
                         <ImgSearch />
-                        <p> {t('headernav.search-button')}</p>
+                        <p> {t('headernav.search-button') as string}</p>
                     </li>
                 </nav>
             </div>

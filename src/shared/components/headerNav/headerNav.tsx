@@ -7,6 +7,7 @@ import MenuDesktop from './MenuDesktop'
 //hook
 import useHeaderNav from './useHeaderNav'
 import useTranslation from '../../i18n/useTranslation'
+import LanguageSelector from '../LanguageSelector/LanguageSelector'
 
 type Props = {
     showLine?: boolean,
@@ -44,6 +45,7 @@ function HeaderNav({
                     }
                 </div>
                 {
+                    //Para DeskTop
                     !isMobile
                         ? <MenuDesktop/>
                         : <div className='menu-burger'
@@ -57,8 +59,11 @@ function HeaderNav({
                             />
                         </div>
                 }
+                <div className='w-full h-[50%] bg-(--border) place-self-center'></div>
+                <LanguageSelector />
             </header>
             {
+                //Para Mobile
                 isMobile
                     ? <MenuMobile useHeaderNav={header} />                    
                     : null

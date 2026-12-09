@@ -1,5 +1,5 @@
-@use '../../../styles/palletes' as plt;
-@use '../../../styles/mixins' as *;
+@use '../../../../styles/palletes' as plt;
+@use '../../../../styles/mixins' as *;
 
 .nav-main {
     display: flex;
@@ -8,8 +8,7 @@
     width: 100%;
     height: 100%;
 
-    ul {
-        margin-right: 32px;
+    ul {    
         display: flex;
         gap: 16px;
         width: auto;
