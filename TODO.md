@@ -6,3 +6,5 @@
 ##DATA **08/12/2026**
     - Faça a tradução de `ProjectCreation.tsx`.
     - Traducao de `ProjectCreation.tsx` ja feita PT-BR
+##DATA **09/12/2026 - 01:41**
+    - Faça o resto da traducao em `AboutUs.tsx`
