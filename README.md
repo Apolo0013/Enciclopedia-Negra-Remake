@@ -9,7 +9,7 @@ Esta nova versão mantém a proposta original de valorizar artistas da comunidad
 Esta versão é um remake de um projeto escolar desenvolvido anteriormente.
 
 - **Versão original:** [Enciclopédia Negra — Original](https://apolo0013.github.io/Enciclopedia-Negra/#/home/)
-- **Nova versão:** [Adicionar link do remake aqui](https://github.com/Apolo0013/Enciclopedia-Negra)
+- **Nova versão:** [Enciclopédia Negra — Ramake](https://apolo0013.github.io/Enciclopedia-Negra-Remake/home)
 
 ## ✨ Principais Melhorias
 
