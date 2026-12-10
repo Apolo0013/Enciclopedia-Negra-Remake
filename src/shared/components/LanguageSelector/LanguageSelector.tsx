@@ -12,7 +12,8 @@ type Props = {
 function LanguageSelector({ height, mobile }: Props) {
     const set = useLanguageStore(state => state.setLanguage)
     const language = useLanguageStore(state => state.language)
-    const [toggle, setToggle] = useState<boolean>(true)
+    //como sao apenas 2 idiomas vamos fazer um pequeno sistema de alternacao entrem elas
+    const [toggle, setToggle] = useState<boolean>(language == 'PT-BR' ? true : false)
     useEffect(() => {
         set(toggle ? "PT-BR" : "EN")
     }, [toggle])

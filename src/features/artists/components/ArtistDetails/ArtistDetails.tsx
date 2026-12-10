@@ -4,12 +4,14 @@ import ImgArrow from '../../assets/ImgArrow'
 //hook
 import { useNavigate, useParams } from 'react-router-dom'
 //data
-import data from '../../../../data'
+import data, { useData } from '../../../../data/useData'
 import {type Alfabeto} from '../../../../data/type'
 //component
 import ArtistAbout from '../ArtistAbout'
 
 function ArtistDetails() {
+    //pegar dados dos artistas
+    const {getDataArtist} = useData()
     //hook route, para pegar parametros
     const {
         letra
@@ -17,7 +19,7 @@ function ArtistDetails() {
     const nv = useNavigate()
     //pegar dados do artista
     const chave = letra as Alfabeto
-    const dados = data[chave]
+    const dados = getDataArtist(chave)
     return (
         <section className='artist-details'>
             <div className='artist-nav'>

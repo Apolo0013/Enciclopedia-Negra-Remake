@@ -1,5 +1,5 @@
 import { useEffect,  useState, type SubmitEvent } from "react"
-import data from "../../../data"
+import data from "../../../data/useData"
 import type { namesInfo, suggestionSearch } from "./type"
 import type { ArtistData } from "../../../data/type"
 
